@@ -1,7 +1,35 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "note": "Les articles « curated: true » sont rédigés et vérifiés à la main. Les articles automatiques sont ajoutés chaque jour par le robot (tools/maj-actualites.mjs) à partir des flux de data/sources-actualites.json.",
  "articles": [
+  {
+   "id": "auto-2026-11-30-bientotdescopsurlajusticefiscaleledebutd",
+   "date": "2026-11-30",
+   "titre": "Bientôt des COP sur la justice fiscale : \"Le début d'une révolution\"",
+   "resume": "Les négociations sur la Convention cadre sur la fiscalité internationale reprennent du 30 novembre au 10 décembre, à Nairobi, au Kenya. @Olia Danilevich Pexels \"A bas bruit, une révolution politique est en cours aux Nations unies\", écrit l’économiste Thomas Piketty dans une tribune au Monde. Cette révolution, elle se joue dans le cadre des négociations du projet de Convention-cadre sur la coopération fiscale internat…",
+   "zone": "France",
+   "theme": "COP et négociations",
+   "importance": "normale",
+   "source": "Novethic",
+   "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bientot-des-cop-sur-la-justice-fiscale-le-debut-dune-revolution",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-11-30"
+  },
+  {
+   "id": "auto-2026-11-29-cesplongeursamateursaidentlascienceenrec",
+   "date": "2026-11-29",
+   "titre": "Ces plongeurs amateurs aident la science en recensant les hippocampes",
+   "resume": "Des plongeurs amateurs scrutent les profondeurs du bassin d'Arcachon pour aider la recherche scientifique sur les hippocampes. Leur déclin semble suivre celui de leur habitat, menacé par le réchauffement climatique. Cap Ferret (Gironde), reportage « Et n'oubliez pas le protocole : si vous voyez un hippocampe, prenez-le en photo, vous noterez toutes les infos une fois sortis. Mais surtout, amusez-vous ! » Comme avant …",
+   "zone": "France",
+   "theme": "Biodiversité",
+   "importance": "normale",
+   "source": "Reporterre",
+   "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-11-30"
+  },
   {
    "id": "auto-2026-11-27-bonnespratiquescsrdlexempledelaperforman",
    "date": "2026-11-27",
@@ -4127,20 +4155,6 @@
    "url": "https://www.amf-france.org/fr/actualites-publications/publications/rapports-etudes-et-analyses/rapport-et-conclusions-sur-des-enjeux-operationnels-relatifs-la-revision-du-reglement-sfdr",
    "impact": "Le régulateur français dit ce qu'il attend d'un plan de transition « crédible ». C'est une bonne grille de relecture pour le plan de transition de votre entreprise.",
    "curated": true
-  },
-  {
-   "id": "auto-2026-09-30-gaspillagealimentaireunfreinalaluttecont",
-   "date": "2026-09-30",
-   "titre": "Gaspillage alimentaire : un frein à la lutte contre le changement climatique",
-   "resume": "Plus d’un milliard de repas sont jetés chaque jour dans le monde. Un gaspillage qui nourrit aussi la crise climatique, en particulier à travers les émissions de méthane produites par la décomposition des déchets organiques.",
-   "zone": "Monde",
-   "theme": "Économie circulaire",
-   "importance": "normale",
-   "source": "ONU Info Climat",
-   "url": "https://news.un.org/feed/view/fr/story/2026/09/1159581",
-   "impact": "",
-   "curated": false,
-   "ajoute": "2026-11-02"
   },
   {
    "id": "ecgt-27-septembre",
