@@ -1,7 +1,49 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "note": "Les articles « curated: true » sont rédigés et vérifiés à la main. Les articles automatiques sont ajoutés chaque jour par le robot (tools/maj-actualites.mjs) à partir des flux de data/sources-actualites.json.",
  "articles": [
+  {
+   "id": "auto-2026-12-23-iaclimatutopiescinqlivrespourreinventern",
+   "date": "2026-12-23",
+   "titre": "IA, climat, utopies... : cinq livres pour réinventer notre avenir",
+   "resume": "\"L’Hiver dernier\", portrait d’une saison en voie de disparition - Le conseil de Florine Morestin Alors qu’année après année, nos montagnes se parent de moins en moins de blanc, que les températures peinent à descendre et que les saisons intermédiaires s’étirent, \"L’Hiver dernier\" ancre sur le papier une saison vouée à s’effacer sous l’effet de […] L’article IA, climat, utopies... : cinq livres pour réinventer notre a…",
+   "zone": "France",
+   "theme": "Climat",
+   "importance": "normale",
+   "source": "Novethic",
+   "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/livres-transition-ecologique-2026-ia-utopies",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-22-leguichetdufondschaleurrouvriradicifinja",
+   "date": "2026-12-22",
+   "titre": "Le guichet du Fonds chaleur rouvrira d'ici fin janvier 2027",
+   "resume": "Ce 22 décembre, le ministère de la Transition écologique annonce, dans un communiqué, la réouverture du dépôt et de l'instruction des dossiers du Fonds chaleur d'ici fin janvier, avec deux relèves de dossiers prévues sur l'année 2027. Pour rappel,...",
+   "zone": "France",
+   "theme": "Actualité RSE",
+   "importance": "normale",
+   "source": "Actu-Environnement",
+   "url": "https://www.actu-environnement.com/ae/news/fonds-chaleur-reouverture-guichet-2027-ministere-transition-ecologique-ademe-48962.php4#xtor=RSS-6",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-22-elninolepicapprochemaissesconsequencesvo",
+   "date": "2026-12-22",
+   "titre": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
+   "resume": "L’actuel épisode El Niño record approche de son pic et devrait rester « très intense » de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient se prolonger bien au-delà.",
+   "zone": "Monde",
+   "theme": "Climat",
+   "importance": "normale",
+   "source": "ONU Info Climat",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-12-23"
+  },
   {
    "id": "auto-2026-12-22-climatelninodevraitrestertresintensejusq",
    "date": "2026-12-22",
@@ -6018,20 +6060,6 @@
    "importance": "normale",
    "source": "Reporterre",
    "url": "https://reporterre.net/Notre-maison-brule-et-on-regarde-les-poubelles-a-Paris-250-000-manifestants-ont-denonce-l",
-   "impact": "",
-   "curated": false,
-   "ajoute": "2026-11-02"
-  },
-  {
-   "id": "auto-2026-10-23-chartarecordtwothirdsofcarsalesinchinaar",
-   "date": "2026-10-23",
-   "titre": "Chart: A record two-thirds of car sales in China are now electric vehicles",
-   "resume": "For the first time, new-energy vehicles (NEVs) made up 67% of new car sales in China in September, according to… The post Chart: A record two-thirds of car sales in China are now electric vehicles appeared first on Carbon Brief .",
-   "zone": "Monde",
-   "theme": "Énergie",
-   "importance": "normale",
-   "source": "Carbon Brief",
-   "url": "https://www.carbonbrief.org/chart-a-record-two-thirds-of-car-sales-in-china-are-now-electric-vehicles",
    "impact": "",
    "curated": false,
    "ajoute": "2026-11-02"
