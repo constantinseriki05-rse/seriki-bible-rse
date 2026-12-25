@@ -1,7 +1,35 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "note": "Les articles « curated: true » sont rédigés et vérifiés à la main. Les articles automatiques sont ajoutés chaque jour par le robot (tools/maj-actualites.mjs) à partir des flux de data/sources-actualites.json.",
  "articles": [
+  {
+   "id": "auto-2026-12-24-jo2030lepremierpostedemissionsdecodesgra",
+   "date": "2026-12-24",
+   "titre": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
+   "resume": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans une tribune au « Monde ».",
+   "zone": "France",
+   "theme": "Climat",
+   "importance": "normale",
+   "source": "Le Monde Planète",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-12-25"
+  },
+  {
+   "id": "auto-2026-12-24-lescontratsdeterritoiresremplacerontlesc",
+   "date": "2026-12-24",
+   "titre": "Les contrats de territoires remplaceront les contrats pour la réussite de la transition écologique",
+   "resume": "Dans une circulaire publiée le 11 décembre 2026, le Premier ministre Sébastien Lecornu lance le chantier des contrats de territoires qui prendront le relais des contrats pour la réussite de la transition écologique (CRTE). Les préfets sont d'ores ...",
+   "zone": "France",
+   "theme": "Économie circulaire",
+   "importance": "normale",
+   "source": "Actu-Environnement",
+   "url": "https://www.actu-environnement.com/ae/news/contrats-territoires-remplacement-crte-transition-ecologique-48967.php4#xtor=RSS-6",
+   "impact": "",
+   "curated": false,
+   "ajoute": "2026-12-25"
+  },
   {
    "id": "auto-2026-12-23-indiareleasesadaptationfirstclimatefinan",
    "date": "2026-12-23",
@@ -6060,20 +6088,6 @@
    "importance": "normale",
    "source": "Carbon Brief",
    "url": "https://www.carbonbrief.org/guest-post-greenland-ice-sheet-shrinks-for-30th-year-in-a-row",
-   "impact": "",
-   "curated": false,
-   "ajoute": "2026-11-02"
-  },
-  {
-   "id": "auto-2026-10-25-notremaisonbruleetonregardelespoubellesa",
-   "date": "2026-10-25",
-   "titre": "« Notre maison brûle et on regarde les poubelles » : à Paris, 250 000 manifestants ont dénoncé l'aveuglement du pouvoir",
-   "resume": "Ni la pluie, ni le parcours modifié à la dernière minute ne les ont arrêtées : des milliers de personnes se sont réunies à Paris le 24 octobre pour cet Acte II de la colère lycéenne et sociale. Reporterre a suivi les membres d'Action Justice Climat. Paris, reportage « Aujourd'hui, on doit se poser les mêmes questions pour aller à une manifestation déclarée que si on préparait une action de désobéissance civile », sou…",
-   "zone": "France",
-   "theme": "Climat",
-   "importance": "normale",
-   "source": "Reporterre",
-   "url": "https://reporterre.net/Notre-maison-brule-et-on-regarde-les-poubelles-a-Paris-250-000-manifestants-ont-denonce-l",
    "impact": "",
    "curated": false,
    "ajoute": "2026-11-02"
